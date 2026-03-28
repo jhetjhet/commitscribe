@@ -1,0 +1,1 @@
+A simple tool to help you make commits efficiently.
